@@ -1,0 +1,1 @@
+{ "name": "Les Crevettes de Compète", "short_name": "Crevettes", "lang": "fr", "start_url": "./", "display": "standalone", "orientation": "portrait", "background_color": "#ff5a3c", "theme_color": "#ff5a3c", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
